@@ -1,3 +1,6 @@
+using Microsoft.EntityFrameworkCore;
+using PlantaCheck.Api.Data;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
